@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Admin Page</title>
+     <style>
+        body {
+            background-color: #eaeaea;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            align-items: center;
+            align-content: center;
+            height: 100vh;
+            padding-top: 10px;
+            background: linear-gradient(to right, #999999, #052943);
+        }
+
+        logut-container {
+            display: flex;
+            flex-direction: column;
+            gap: 202px;
+            align-items: center;
+        }
+
+        h1 {
+            color: #ffffff;
+        }
+
+        a {
+            text-decoration: none;
+            background-color: #3c3e9f;
+            color: white;
+            padding: 10px 20px;   
+            
+        }
+            
+            
+            input {
+              width: 100%;
+              padding: 10px;
+              margin: 10px 0;
+              border: 1px solid #bcc5ce;
+              background: transparent;
+              outline: none;
+              transition: all 0.3s ease;
+              color: #fff;
+            }
+
+            button {
+                text-decoration: none;
+                background-color: #1f226a;
+                color: rgb(96, 86, 86);
+                padding: 10px 20px;   
+                border: none;
+                border-radius: 5px;
+                font-size: 16px;
+                transition: background-color 0.3s ease;
+            }
+
+            a:hover {
+                background-color: #2a2c6f;
+                gap: cursor;
+                
+            }
+            
+        
+
+        
+     </style>
+</head>
+<body>
+    <h1>Welcome, {{ username }}!</h1>
+    <p>You have successfully logged in.</p>
+    <a href="/">LOG OUT</a>
+</body>
+</html>
